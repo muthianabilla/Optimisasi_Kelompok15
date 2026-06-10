@@ -1,0 +1,5 @@
+bonmin.time_limit 300
+bonmin.node_limit 200000
+bonmin.allowable_gap 2
+bonmin.allowable_fraction_gap 0.001
+bonmin.solution_limit 1
